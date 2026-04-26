@@ -1,0 +1,23 @@
+.container {
+    display: flex;
+    gap: 50px;
+}
+
+.palette {
+    display: grid;
+    grid-template-columns: repeat(3, 60px);
+    gap: 10px;
+}
+
+.color-box {
+    width: 60px;
+    height: 60px;
+    cursor: pointer;
+}
+
+.color-box[data-color="red"] { background: red; }
+.color-box[data-color="blue"] { background: blue; }
+.color-box[data-color="green"] { background: green; }
+.color-box[data-color="yellow"] { background: yellow; }
+.color-box[data-color="purple"] { background: purple; }
+.color-box[data-color="orange"] { background: orange; }
